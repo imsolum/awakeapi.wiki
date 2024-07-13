@@ -1,5 +1,3 @@
-# AwakeAPI Documentation
-
 ## Introduction
 
 ### Overview
