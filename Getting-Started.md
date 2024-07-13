@@ -47,4 +47,8 @@ To configure AwakeAPI, you can use the provided in-game commands to select and s
 
 For example, for an OpenAI model, you could simply use `/setAI <key> <model>`, for OAI-Like (such as TogetherAI), you would the following format `/setAI <key> <model> <endpoint>` i.e. `/setAI <key> meta-llama/Llama-3-70b-chat-hf https://api.together.xyz/v1/chat/completions` or `/setAI <key> model https://api.together.xyz/v1/chat/completions` to get a list of available models at that endpoint. Lastly, for local models (also OAI-Like), ensure no key is set for the endpoint and run the command `/setAI <endpoint>`.
 
+### Tutorials / Examples
+
+You can find a number of tutorials [here]()
+
 ---
