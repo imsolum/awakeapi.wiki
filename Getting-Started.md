@@ -49,6 +49,6 @@ For example, for an OpenAI model, you could simply use `/setAI <key> <model>`, f
 
 ### Tutorials / Examples
 
-You can find a number of tutorials [here]()
+You can find a number of tutorials [here](https://github.com/imsolum/awakeapi/wiki/Tutorials)
 
 ---
