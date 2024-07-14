@@ -178,7 +178,7 @@ AwakeApiFunctionReg.registerFunction(
 );
 ```
 
-Where my `MyCustomFunctions` class might look like this:
+Where my `MyCustomFunctions::locate` method might look like this:
 
 ```java
 private static void locate(AIFunctionParams params) {
