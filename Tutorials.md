@@ -164,7 +164,7 @@ Here's a breakdown of what this method is doing
 _Note: The `AwakeApiMobQuery::makeBusy` is a method that allows a mob to be marked as `busy` with another mob. By default, its main purpose is to ensure that it doesn't stick to the player during the period it is busy. Additionally, `AwakeApiMobQuery::freeBusy` will be called automatically if a mob that is killed, was killed by a mob that was marked as busy (i.e. specifically targeting it). As a result, in this example, we don't need to worry about freeing `currentMob`._
 
 
-From the perspective of the LLM, it'll merely be given the description you defined (in this case, `"Attack a specified mob. Usage: ATTACK_{MOB_NAME}"`). What's **extremely important** is that the description is not only concise, but explicitly denotes if an extension is required (i.e. via `_{extension}`. The extension is not just limited to mob names, and a further example is given below.
+From the perspective of the LLM, it'll merely be given the description you defined (in this case, `"Attack a specified mob. Usage: ATTACK_{MOB_NAME}"`). What's **extremely important** is that the description is not only concise, but explicitly denotes if an extension is required (i.e. via `_{extension}`. The extension is not just limited to mob names, and a further example is given below. Additionally, it is **highly recommended** that you include some sort of usage description, as a standard convention will make following instructions significantly easier for the AI (especially if multiple mods create their own functions).
 
 ### Example 2
 
